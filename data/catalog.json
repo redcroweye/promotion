@@ -1,0 +1,201 @@
+{
+  "venues": [
+    {
+      "id": "silverado",
+      "name": "Silverado",
+      "city": "Deadwood",
+      "status": "event-listed; current menu unverified",
+      "source": "https://www.deadwood.com/event/zero-proof/"
+    },
+    {
+      "id": "midnight-star",
+      "name": "Midnight Star",
+      "city": "Deadwood",
+      "status": "event-listed; current menu unverified",
+      "source": "https://www.deadwood.com/event/zero-proof/"
+    },
+    {
+      "id": "deadwood-soda-saloon",
+      "name": "Deadwood Soda Saloon",
+      "city": "Deadwood",
+      "status": "event-listed; current menu unverified",
+      "source": "https://www.deadwood.com/event/zero-proof/"
+    },
+    {
+      "id": "ian-munsick-s-cowboy-grill-landmark",
+      "name": "Ian Munsick’s Cowboy Grill / Landmark",
+      "city": "Deadwood",
+      "status": "event-listed; current menu unverified",
+      "source": "https://www.deadwood.com/event/zero-proof/"
+    },
+    {
+      "id": "deadwood-social-club",
+      "name": "Deadwood Social Club",
+      "city": "Deadwood",
+      "status": "event-listed; current menu unverified",
+      "source": "https://www.deadwood.com/event/zero-proof/"
+    },
+    {
+      "id": "tin-lizzie-best-brews",
+      "name": "Tin Lizzie / Best Brews",
+      "city": "Deadwood",
+      "status": "event-listed; current menu unverified",
+      "source": "https://www.deadwood.com/event/zero-proof/"
+    },
+    {
+      "id": "jacobs-brewhouse",
+      "name": "Jacobs Brewhouse",
+      "city": "Deadwood",
+      "status": "event-listed; current menu unverified",
+      "source": "https://www.deadwood.com/event/zero-proof/"
+    },
+    {
+      "id": "rocksino",
+      "name": "Rocksino",
+      "city": "Deadwood",
+      "status": "event-listed; current menu unverified",
+      "source": "https://www.deadwood.com/event/zero-proof/"
+    },
+    {
+      "id": "durty-nelly-s",
+      "name": "Durty Nelly’s",
+      "city": "Deadwood",
+      "status": "event-listed; current menu unverified",
+      "source": "https://www.deadwood.com/event/zero-proof/"
+    },
+    {
+      "id": "franklin-hotel",
+      "name": "Franklin Hotel",
+      "city": "Deadwood",
+      "status": "event-listed; current menu unverified",
+      "source": "https://www.deadwood.com/event/zero-proof/"
+    },
+    {
+      "id": "mustang-sally-s",
+      "name": "Mustang Sally’s",
+      "city": "Deadwood",
+      "status": "event-listed; current menu unverified",
+      "source": "https://www.deadwood.com/event/zero-proof/"
+    },
+    {
+      "id": "brass-rail",
+      "name": "Brass Rail",
+      "city": "Rapid City",
+      "status": "research lead; verify menu"
+    },
+    {
+      "id": "social-house",
+      "name": "Social House",
+      "city": "Rapid City",
+      "status": "research lead; verify menu"
+    },
+    {
+      "id": "windsor-block",
+      "name": "Windsor Block",
+      "city": "Rapid City",
+      "status": "research lead; verify menu"
+    },
+    {
+      "id": "pour-54",
+      "name": "Pour 54",
+      "city": "Rapid City",
+      "status": "research lead; verify menu"
+    },
+    {
+      "id": "bin-605",
+      "name": "BIN 605",
+      "city": "Rapid City",
+      "status": "research lead; verify menu"
+    }
+  ],
+  "brands": [
+    {
+      "id": "elysian",
+      "name": "Elysian",
+      "url": "https://www.elysianbrewing.com/",
+      "status": "regional availability unverified"
+    },
+    {
+      "id": "athletic-brewing",
+      "name": "Athletic Brewing",
+      "url": "https://athleticbrewing.com/",
+      "status": "regional availability unverified"
+    },
+    {
+      "id": "best-day-brewing",
+      "name": "Best Day Brewing",
+      "url": "https://bestdaybrewing.com/",
+      "status": "regional availability unverified"
+    },
+    {
+      "id": "bero",
+      "name": "BERO",
+      "url": "https://berobrewing.com/",
+      "status": "regional availability unverified"
+    },
+    {
+      "id": "seedlip",
+      "name": "Seedlip",
+      "url": "https://www.seedlipdrinks.com/",
+      "status": "regional availability unverified"
+    },
+    {
+      "id": "mingle-mocktails",
+      "name": "Mingle Mocktails",
+      "url": "https://www.minglemocktails.com/",
+      "status": "regional availability unverified"
+    },
+    {
+      "id": "spiritless",
+      "name": "Spiritless",
+      "url": "https://spiritless.com/",
+      "status": "regional availability unverified"
+    }
+  ],
+  "drinks": [
+    {
+      "id": "nice-dust",
+      "name": "Nice Dust",
+      "brand_id": "elysian",
+      "status": "user-reported favorite; ABV and availability unverified"
+    },
+    {
+      "id": "run-wild",
+      "name": "Run Wild",
+      "brand_id": "athletic-brewing",
+      "status": "availability unverified"
+    }
+  ],
+  "distributors": [
+    {
+      "id": "quality-brands-of-the-black-hills",
+      "name": "Quality Brands of the Black Hills",
+      "status": "research lead; territory and portfolio unverified"
+    },
+    {
+      "id": "fisher-beverage",
+      "name": "Fisher Beverage",
+      "status": "research lead; territory and portfolio unverified"
+    },
+    {
+      "id": "global-distributing",
+      "name": "Global Distributing",
+      "status": "research lead; territory and portfolio unverified"
+    }
+  ],
+  "events": [
+    {
+      "id": "deadwood-zero-proof",
+      "name": "Zero Proof Deadwood",
+      "url": "https://www.deadwood.com/event/zero-proof/",
+      "status": "independent event; confirm details with organizer"
+    },
+    {
+      "id": "no-booza-palooza",
+      "name": "NoBooza Palooza 2027",
+      "url": "../",
+      "status": "January 23, 2027 • Box Elder"
+    }
+  ],
+  "news": []
+}
